@@ -25,7 +25,10 @@ export default function AllMealsScreen() {
   );
 
   return (
-    <ScrollView style={globalStyles.container}>
+    <ScrollView
+      style={globalStyles.container}
+      contentContainerStyle={globalStyles.scrollContent}
+    >
       <View style={globalStyles.header}>
         <Text style={globalStyles.title}>All Meals</Text>
         <TouchableOpacity onPress={handleClearAll}>

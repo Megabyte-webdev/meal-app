@@ -26,7 +26,10 @@ export default function HomeScreen() {
   );
 
   return (
-    <ScrollView style={globalStyles.container}>
+    <ScrollView
+      style={globalStyles.container}
+      contentContainerStyle={globalStyles.scrollContent}
+    >
       <View style={globalStyles.header}>
         <Text style={globalStyles.title}>MacroZone</Text>
         <ShareButton meals={meals} />

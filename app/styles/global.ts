@@ -14,7 +14,10 @@ export const globalStyles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: colors.background,
+  },
+  scrollContent: {
     paddingTop: 60,
+    paddingBottom: 20,
     paddingHorizontal: 20,
   },
   title: {

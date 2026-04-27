@@ -1,50 +1,101 @@
-# Welcome to your Expo app 👋
+# 🥗 Meal-App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Meal-App** is a high-performance, intuitive meal tracking application built with React Native and Expo. Designed for speed and simplicity, it allows users to monitor daily nutritional macros, manage meal history locally, and stay consistent with dietary goals.
 
-## Get started
+---
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+- **Macro Tracking:** Visual breakdown of Proteins, Carbs, and Fats using the `MacroGrid`.
+- **Meal Management:** Add new entries and manage history with `RecentMeals`.
+- **Smart Reminders:** Integrated `ReminderToggle` to ensure you never miss a tracking window.
+- **Data Portability:** Share your daily progress or export meal data via the `ShareButton`.
+- **Offline First:** Uses optimized local storage to ensure your data stays on your device and loads instantly.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 📥 Download
 
-In the output, you'll find options to open the app in a
+You can download and test the latest version of the app directly on your Android device:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- **[Download Meal-App APK](https://expo.dev/artifacts/eas/psccESZcp5GKxYSueHNGoy.apk)** > **Note:** Since this is a preview build, you may need to enable "Install from Unknown Sources" in your Android settings.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 🚀 Tech Stack
 
-When you're ready, run:
+- **Framework:** [Expo](https://expo.dev/) (React Native)
+- **Routing:** [Expo Router](https://docs.expo.dev/router/introduction/) (File-based)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Backend:** Local Persistence (AsyncStorage architecture)
+- **Build Tool:** [EAS (Expo Application Services)](https://expo.dev/eas)
 
-```bash
-npm run reset-project
+---
+
+## 🛠️ Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (LTS)
+- [Expo Go](https://expo.dev/go) app on your mobile device (for development)
+
+### Installation & Setup
+
+1.  **Clone the repository:**
+
+    ```bash
+    git clone https://github.com/yourusername/meal-app.git
+    cd meal-app
+    ```
+
+2.  **Install dependencies:**
+
+    ```bash
+    npm install
+    ```
+
+3.  **Start the development server:**
+
+    ```bash
+    npx expo start
+    ```
+
+4.  **Run on Device:**
+    Scan the QR code in your terminal using the **Expo Go** app.
+
+---
+
+## 🏗️ Project Structure
+
+```text
+meal-app/
+├── app/                # Main screens and navigation logic
+├── components/         # UI Components (Header, MacroGrid, Buttons)
+├── storage/            # Data logic and TypeScript interfaces
+├── styles/             # Global themes and CSS-in-JS definitions
+└── assets/             # Media assets and icons
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 📦 Deployment
 
-To learn more about developing your project with Expo, look at the following resources:
+To generate a new preview build for Android, run:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+eas build --platform android --profile preview
+```
 
-## Join the community
+_If you encounter a `getaddrinfo ENOTFOUND` error during upload, please check your DNS settings or verify your connection to Google Cloud services._
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+### 🛠 Contributing
+
+Feel free to fork this repository and submit pull requests. For major changes, please open an issue first to discuss what you would like to change.
